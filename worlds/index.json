@@ -44,8 +44,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 23352,
-   "updated": "2026-12-06T20:45:04Z"
+   "villages": 23473,
+   "updated": "2026-12-07T08:39:15Z"
   },
   {
    "id": "de262",
@@ -91,8 +91,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 10522,
-   "updated": "2026-12-06T20:45:00Z"
+   "villages": 10552,
+   "updated": "2026-12-07T08:39:11Z"
   },
   {
    "id": "de261",
@@ -144,8 +144,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 51087,
-   "updated": "2026-12-06T20:44:56Z"
+   "villages": 51124,
+   "updated": "2026-12-07T08:39:06Z"
   },
   {
    "id": "de260",
@@ -188,8 +188,8 @@
     "catapult": 75.0,
     "snob": 75.0
    },
-   "villages": 16624,
-   "updated": "2026-12-06T20:44:52Z"
+   "villages": 16629,
+   "updated": "2026-12-07T08:39:02Z"
   },
   {
    "id": "de259",
@@ -241,8 +241,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 51034,
-   "updated": "2026-12-06T20:44:48Z"
+   "villages": 51051,
+   "updated": "2026-12-07T08:38:57Z"
   },
   {
    "id": "de258",
@@ -285,8 +285,8 @@
     "catapult": 75.0,
     "snob": 75.0
    },
-   "villages": 26734,
-   "updated": "2026-12-06T20:44:43Z"
+   "villages": 26742,
+   "updated": "2026-12-07T08:38:52Z"
   },
   {
    "id": "de257",
@@ -332,8 +332,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 64615,
-   "updated": "2026-12-06T20:44:39Z"
+   "villages": 64630,
+   "updated": "2026-12-07T08:38:48Z"
   },
   {
    "id": "de256",
@@ -382,8 +382,8 @@
     "catapult": 75.0,
     "snob": 75.0
    },
-   "villages": 25602,
-   "updated": "2026-12-06T20:44:35Z"
+   "villages": 25609,
+   "updated": "2026-12-07T08:38:43Z"
   },
   {
    "id": "de254",
@@ -427,7 +427,7 @@
     "snob": 75.0
    },
    "villages": 26594,
-   "updated": "2026-12-06T20:44:31Z"
+   "updated": "2026-12-07T08:38:38Z"
   },
   {
    "id": "de253",
@@ -473,8 +473,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 57205,
-   "updated": "2026-12-06T20:44:27Z"
+   "villages": 57204,
+   "updated": "2026-12-07T08:38:34Z"
   },
   {
    "id": "dec5",
@@ -526,61 +526,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 49210,
-   "updated": "2026-12-06T20:45:13Z"
-  },
-  {
-   "id": "dec4",
-   "url": "https://dec4.die-staemme.de",
-   "speed": 4.0,
-   "unitSpeed": 0.5,
-   "millis": true,
-   "archer": true,
-   "knight": true,
-   "units": [
-    "spear",
-    "sword",
-    "axe",
-    "archer",
-    "spy",
-    "light",
-    "marcher",
-    "heavy",
-    "ram",
-    "catapult",
-    "knight",
-    "snob"
-   ],
-   "speeds": {
-    "spear": 9.0,
-    "sword": 11.0,
-    "axe": 9.0,
-    "archer": 9.0,
-    "spy": 4.5,
-    "light": 5.0,
-    "marcher": 5.0,
-    "heavy": 5.5,
-    "ram": 15.0,
-    "catapult": 15.0,
-    "knight": 5.0,
-    "snob": 17.5
-   },
-   "def": {
-    "spear": 30.0,
-    "sword": 32.5,
-    "axe": 7.5,
-    "archer": 45.0,
-    "spy": 1.5,
-    "light": 35.0,
-    "marcher": 35.0,
-    "heavy": 140.0,
-    "ram": 35.0,
-    "catapult": 75.0,
-    "knight": 325.0,
-    "snob": 75.0
-   },
-   "villages": 52463,
-   "updated": "2026-12-06T20:45:09Z"
+   "villages": 49256,
+   "updated": "2026-12-07T08:39:20Z"
   },
   {
    "id": "dep21",
@@ -632,8 +579,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 37620,
-   "updated": "2026-12-06T20:45:22Z"
+   "villages": 37660,
+   "updated": "2026-12-07T08:39:30Z"
   },
   {
    "id": "dep20",
@@ -686,7 +633,7 @@
     "snob": 75.0
    },
    "villages": 51847,
-   "updated": "2026-12-06T20:45:17Z"
+   "updated": "2026-12-07T08:39:25Z"
   }
  ]
 }
