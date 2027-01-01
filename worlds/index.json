@@ -44,8 +44,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 36802,
-   "updated": "2027-01-01T07:19:48Z"
+   "villages": 37129,
+   "updated": "2027-01-01T20:09:34Z"
   },
   {
    "id": "de262",
@@ -91,8 +91,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 15672,
-   "updated": "2027-01-01T07:19:45Z"
+   "villages": 15820,
+   "updated": "2027-01-01T20:09:29Z"
   },
   {
    "id": "de261",
@@ -144,8 +144,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 54037,
-   "updated": "2027-01-01T07:19:41Z"
+   "villages": 54132,
+   "updated": "2027-01-01T20:09:25Z"
   },
   {
    "id": "de260",
@@ -188,8 +188,8 @@
     "catapult": 75.0,
     "snob": 75.0
    },
-   "villages": 17511,
-   "updated": "2027-01-01T07:19:37Z"
+   "villages": 17584,
+   "updated": "2027-01-01T20:09:20Z"
   },
   {
    "id": "de259",
@@ -241,8 +241,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 52904,
-   "updated": "2027-01-01T07:19:33Z"
+   "villages": 53027,
+   "updated": "2027-01-01T20:09:15Z"
   },
   {
    "id": "de258",
@@ -285,8 +285,8 @@
     "catapult": 75.0,
     "snob": 75.0
    },
-   "villages": 28164,
-   "updated": "2027-01-01T07:19:29Z"
+   "villages": 28264,
+   "updated": "2027-01-01T20:09:10Z"
   },
   {
    "id": "de257",
@@ -333,7 +333,7 @@
     "snob": 75.0
    },
    "villages": 65304,
-   "updated": "2027-01-01T07:19:25Z"
+   "updated": "2027-01-01T20:09:05Z"
   },
   {
    "id": "de256",
@@ -383,7 +383,7 @@
     "snob": 75.0
    },
    "villages": 25683,
-   "updated": "2027-01-01T07:19:21Z"
+   "updated": "2027-01-01T20:08:59Z"
   },
   {
    "id": "de254",
@@ -427,54 +427,7 @@
     "snob": 75.0
    },
    "villages": 26594,
-   "updated": "2027-01-01T07:19:18Z"
-  },
-  {
-   "id": "de253",
-   "url": "https://de253.die-staemme.de",
-   "speed": 1.0,
-   "unitSpeed": 1.0,
-   "millis": true,
-   "archer": false,
-   "knight": true,
-   "units": [
-    "spear",
-    "sword",
-    "axe",
-    "spy",
-    "light",
-    "heavy",
-    "ram",
-    "catapult",
-    "knight",
-    "snob"
-   ],
-   "speeds": {
-    "spear": 18.0,
-    "sword": 22.0,
-    "axe": 18.0,
-    "spy": 9.0,
-    "light": 10.0,
-    "heavy": 11.0,
-    "ram": 30.0,
-    "catapult": 30.0,
-    "knight": 10.0,
-    "snob": 35.0
-   },
-   "def": {
-    "spear": 30.0,
-    "sword": 37.5,
-    "axe": 7.5,
-    "spy": 1.5,
-    "light": 35.0,
-    "heavy": 140.0,
-    "ram": 35.0,
-    "catapult": 75.0,
-    "knight": 325.0,
-    "snob": 75.0
-   },
-   "villages": 57205,
-   "updated": "2027-01-01T07:19:13Z"
+   "updated": "2027-01-01T20:08:54Z"
   },
   {
    "id": "dec5",
@@ -527,7 +480,7 @@
     "snob": 75.0
    },
    "villages": 50400,
-   "updated": "2027-01-01T07:19:52Z"
+   "updated": "2027-01-01T20:09:40Z"
   },
   {
    "id": "dep21",
@@ -579,8 +532,8 @@
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 41759,
-   "updated": "2027-01-01T07:20:00Z"
+   "villages": 41851,
+   "updated": "2027-01-01T20:09:51Z"
   },
   {
    "id": "dep20",
@@ -633,24 +586,22 @@
     "snob": 75.0
    },
    "villages": 51892,
-   "updated": "2027-01-01T07:19:56Z"
+   "updated": "2027-01-01T20:09:45Z"
   },
   {
    "id": "des1",
    "url": "https://des1.die-staemme.de",
-   "speed": 280.0,
-   "unitSpeed": 0.4,
+   "speed": 400.0,
+   "unitSpeed": 0.3,
    "millis": true,
-   "archer": true,
+   "archer": false,
    "knight": true,
    "units": [
     "spear",
     "sword",
     "axe",
-    "archer",
     "spy",
     "light",
-    "marcher",
     "heavy",
     "ram",
     "catapult",
@@ -658,35 +609,31 @@
     "snob"
    ],
    "speeds": {
-    "spear": 0.160714,
-    "sword": 0.196429,
-    "axe": 0.160714,
-    "archer": 0.160714,
-    "spy": 0.080357,
-    "light": 0.089286,
-    "marcher": 0.089286,
-    "heavy": 0.098214,
-    "ram": 0.267857,
-    "catapult": 0.267857,
-    "knight": 0.089286,
-    "snob": 0.3125
+    "spear": 0.15,
+    "sword": 0.183333,
+    "axe": 0.15,
+    "spy": 0.075,
+    "light": 0.083333,
+    "heavy": 0.091667,
+    "ram": 0.25,
+    "catapult": 0.25,
+    "knight": 0.083333,
+    "snob": 0.291667
    },
    "def": {
     "spear": 30.0,
-    "sword": 32.5,
+    "sword": 37.5,
     "axe": 7.5,
-    "archer": 45.0,
     "spy": 1.5,
     "light": 35.0,
-    "marcher": 35.0,
     "heavy": 140.0,
     "ram": 35.0,
     "catapult": 75.0,
     "knight": 325.0,
     "snob": 75.0
    },
-   "villages": 694,
-   "updated": "2027-01-01T07:20:03Z"
+   "villages": 1793,
+   "updated": "2027-01-01T20:09:55Z"
   }
  ]
 }
